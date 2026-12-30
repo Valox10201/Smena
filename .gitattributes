@@ -1,0 +1,3 @@
+* text=auto
+data/*.txt -text -diff linguist-vendored
+docs/*.svg text eol=lf
